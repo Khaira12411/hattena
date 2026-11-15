@@ -1,0 +1,15 @@
+Blacklisted_People = [
+1450323777597476975, # Lau's Alt
+708365674828922931, # Tato's Alt
+671095561289465857, # Tato
+774301981253697555, # Shiro
+1135358621635596381, # Rachel
+586719525953601560, # Rachel's Alt
+1439506993839869993, # Rachel's Alt Two
+1266916796292792440, # Ak
+290402882350481409, # Austin Alt
+1319498890319233086, # Austin
+]
+
+def is_blacklisted(user_id):
+    return user_id in Blacklisted_People

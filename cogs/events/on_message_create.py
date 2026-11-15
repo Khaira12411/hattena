@@ -23,7 +23,7 @@ from utils.listener_func.perks_listener import perks_listener
 from utils.listener_func.straydex_handler import straydex_command_handler
 from utils.functions.promo import promo_autoresponder
 from utils.logs.pretty_log import pretty_log
-
+from utils.functions.blacklist import is_blacklisted
 PERK_BANNED_PHRASES = {"PokeMeow Clans — Perks Info", "PokeMeow Clans — Rank Info"}
 ignore_prefix_commands = [
     "!pray",
@@ -77,6 +77,9 @@ class MessageCreateListener(commands.Cog):
         guild = message.guild
         if not guild:
             return  # Skip DMs
+        
+        if is_blacklisted(message.author.id):
+            return  # Ignore blacklisted users
 
         # ————————————————————————————————
         # 🩵 MH Lookup Listener
