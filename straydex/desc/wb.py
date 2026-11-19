@@ -717,7 +717,7 @@ EVs: `SPA 252` `SPD 252` `HP 4`
 - **Octillery #224**
 Ability: `Sniper`
 Equip: `Black_Sludge | Toxic_Orb`
-Moves: `Entrainment` `Captivate` `Acid-Spray`
+Moves: `Entrainment` `Confide` `Acid-Spray`
 EVs: `HP 252` `SPD 252`
 
 - **Smeargle #235**
@@ -734,7 +734,7 @@ EVs: `SPA 252` `SPD 252` `HP 4`
 **MVP STRATEGY:** {Emojis.star}
 - Get Entrainment on Remoraid before evolving to Octillery, then change its ability to Sniper.
 - Use 3x Aux Guard.
-- With **Octillery** use 1x `Entrainment`, 3x `Captivate`, 3x `Acid-Spray`, then when Octillery dies swap to **Smeargle**.
+- With **Octillery** use 1x `Entrainment`, 6x `Captivate`, 3x `Acid-Spray`, then when Octillery dies swap to **Smeargle**.
 - With **Smeargle** use 3x `Aux Powerguard`, 9x `Acupressure` then `Baton-Pass` to **Mega-Mewtwo-Y**.
 - With **Mega-Mewtwo-Y**, use `Role-Play` to copy Sniper ability, then spam `Stored-Power`, and use Max Potions to heal. Alternate between `Mist/Psychic-Terrain` to prevent stat reduction/increase damage."""
 
@@ -1063,6 +1063,29 @@ EVs: `HP 252` `DEF 252` `SPD 4`
 - With **Umbreon** use  1x `Captivate`, 2x `Focus-Energy`, 3x `Screech`, then `Baton-Pass` to **Mega-Latias**.
 - With **Mega-Latias**, use 1x `Hone-Claws`, 1x `Substitute`, 1x `Magic-Room`, then `Baton-Pass` to **Shuckle**.
 - With **Shuckle**, use `1x Defense-Curl`, 1x `Power-Trick`, then spam `Rollout`. Use Max Potions to heal."""
+    mel = f"""**TEAM:**
+- **Sylveon #700**
+Equip: `Loaded_Dice`
+Moves: `Mystical-Fire` `Fake-Tears` `Focus-Energy` `Baton-Pass`
+EVs: `HP 252` `SPD 252`
+
+- **Smeargle #1235**
+Equip: `Loaded_Dice`
+Moves: `Aqua-Ring` `Ingrain` `Tar-Shot` `Baton-Pass`
+EVs: `HP 252` `SPD 252`
+
+- **Gmax Charizard #7145**
+Ability: `Solar-Power`
+Nature: `+SpA (Any +SpA Nature except Rash)`
+Equip: `Choice_Specs`
+Moves: `Max-Flare`
+EVs: `SPA 252` `SPD 252` `HP 4`
+
+**MVP STRATEGY:** {Emojis.star}
+- Use 3x Aux Powerguard.
+- With **Sylveon** use 3x `Mystical-Fire`, 3x `Fake-Tears`, 2x `Focus-Energy`, then `Baton-Pass` to **Smeargle**.
+- With **Smeargle** use 1x `Aqua-Ring`, 1x `Ingrain`, 1x `Tar-Shot`, then `Baton-Pass` to **Gmax Charizard**.
+- With **Gmax Charizard**, spam `Max-Flare`, and use Max Potions to heal."""
 
     zard = f"""**TEAM:**
 - **Sylveon #700**

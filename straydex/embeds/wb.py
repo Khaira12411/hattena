@@ -109,12 +109,15 @@ def wb_mvp_strat(guild: discord.Guild, boss_name: str, user_display_name: str):
     elif boss_name in ["dur"]:
         strat = WB_MVPStrat.braviary
 
-    elif boss_name in ["mel", "ril", "cor", "cop"]:
+    elif boss_name in ["ril", "cor", "cop"]:
         strat = WB_MVPStrat.zard
 
     elif boss_name in ["dre", "fla", "app"]:
         strat = WB_MVPStrat.gard2
 
+    elif boss_name == "mel":
+        strat = WB_MVPStrat.mel
+        
     elif boss_name in ["orb", "hat"]:
         strat = WB_MVPStrat.incineroar
 
