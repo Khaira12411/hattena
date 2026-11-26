@@ -216,7 +216,7 @@ class SD_MC_REG_STRAT:
 > Equip: `Leftovers`
 > Moves: `Judgment` `Recover` `Calm-Mind` `Iron-Defense`
 > EVs: `HP 252` `SPD 252` `DEF 4`
-- **Alakazam**
+- **Alakazam #65**
 > Equip: `Luck_Incense`
 > Moves: NA
 
@@ -943,7 +943,7 @@ __Or__
 > Equip: `Luck_Incense`
 > Moves: `Memento` `Charm` `Protect`
 - **Golden Arceus #9493**
-> Equip: `Leftovers`
+> Equip: `Leftovers | Covert_Cloak`
 > Moves: `Iron-Defense` `Recover` `Toxic` `Cosmic-Power`
 > EVs: `HP 252` `DEF 128` `SPD 128`
 - **Pidgeot #18**
@@ -957,6 +957,7 @@ __Or__
 - [Arceus] Recover on Low HP
 
 > <a:fidough_wow:1283739703140679703>  ***FidNotes:***
+- Against Mega-Rayquaza/Rayquaza, lead use Protect to bait V-Create and swap to Pidgeot to bait it again then Charm.
 - You can also use Arceus-Electric/Ice/Rock.
 - Use Iron-Defense first instead of Cosmic-Power if you are against a strong physical attacker first then  do Cosmic-Power after.
 - In finals against Arceus lead, use Protect then swap to Pidgeot let it die then use protect again to bait V-Create then do the usual setup with Arceus."""
@@ -1003,24 +1004,26 @@ __Or__
 - [Arceus] Recover on Low HP"""
 
     sab = f"""**TEAM:**
-- **Golden Zacian #9888**
+- **Mega-Banette #7124**
 > Equip: `Choice_Scarf`
-> Moves: `Noble-Roar`
-> EVs: `SPE 252` `HP 252`
-- **Arceus-Fairy #7618**
-> Equip: `Leftovers`
-> Moves: `Judgment` `Recover` `Calm-Mind` `Iron-Defense`
-> EVs: `HP 252` `DEF 128` `SPD 128`
+> Moves: `Trick` `Destiny-Bond`
 - **Sableye #302**
+> Ability: `Prankster`
 > Equip: `Luck_Incense`
-> Moves: NA
+> Moves: `Destiny-Bond`
+- **Golden Zacian-Crowned #7893**
+> Equip: `Choice_Cloak`
+> Moves: `Behemoth-Blade` `Play-Rough` `Crunch` `Sacred-Sword | Close-Combat`
+> EVs: `ATK 252` `HP 252` or `ATK 252 DEF 128 SPD 128`
 
 **STRATEGY:**
-- [Zacian] Noble-Roar -6 or until it dies
-- [Arceus] Calm-Mind +6
-- [Arceus] Iron-Defense +6
-- [Arceus] Judgment spam
-- [Arceus] Recover on Low HP"""
+- [Mega-Banette] Destiny-Bond
+- [Sableye] Destiny-Bond
+- [Zacian-Crowned] Behemoth-Blade | Play-Rough
+
+> <a:fidough_wow:1283739703140679703>  ***FidNotes:***
+- Sableye must have Prankster ability
+- If the first mon is weak, swap to G Zacian-Crowned and sweep to keep Destiny Bonds for later uses"""
 
     sal = f"""**TEAM:**
 **__1st Position__**
@@ -1542,7 +1545,33 @@ class SD_MC_GOLD_STRAT:
 
 > <a:fidough_wow:1283739703140679703> ***FidNotes:***  *You can also use Arceus-Fire/Ground with Leftovers and Judgment/Flamethrower.*"""
 
-    ala = None
+    ala = f"""**TEAM:**
+- **Mimikyu #778**
+> Equip: `Flame_Orb`
+> Moves: `Trick-Room` `Charm` `Light-Screen`
+- **Gmax-Corviknight #7184**
+> Equip: `Leftovers | Covert_Cloak`
+> Moves: `Bulk-Up` `Roost` `Max-Quake` `Power-Trip`
+> EVs: `HP 252` `SPD 252` `DEF 4`
+- **Alakazam #65**
+> Equip: `Choice_Scarf`
+> Moves: `Trick` `Captivate` `Gravity` `Knock-Off`
+
+**STRATEGY:**
+- [Mimikyu] Trick-Room
+- [Mimikyu] Light-Screen | Charm
+- [Alakazam] Captivate
+- [Corviknight] Max-Quake +6
+- [Corviknight] Bulk-Up +6
+- [Corviknight] Power-Trip spam
+- [Corviknight] Roost on Low HP
+
+> <a:fidough_wow:1283739703140679703> ***FidNotes for Warmups***:
+**Notes:**
+- Use Trick-Room with Mimikyu, then:
+  - +Use Light-Screen with Mimikyu, Gravity with Alakazam against Golden Galarian Articuno
+  - +Use Charm/Light-Screen with Mimikyu corresponds to what move enemy used or what enemy (Recommend Light-Screen then Captivate with Alakazam because most enemy are special attackers)
+  - +Knock-Off if enemy has strong items"""
 
     alt = """**TEAM:**
 - **Altaria #334**
@@ -2013,7 +2042,28 @@ B. For Kangaskhan w/ Sash
 
 > <a:fidough_wow:1283739703140679703>  ***FidNotes:*** *When using Golden Mewtwo, If you are against run ending threats, use zap cannon instead then self destruct.*"""
 
-    pid = None
+    pid = f"""**TEAM:**
+- **Whimsicott #547**
+> Equip: `Luck_Incense`
+> Moves: `Memento` `Switcheroo` `Leech-Seed`
+- **Golden Arceus #9493**
+> Equip: `Covert_Cloak`
+> Moves: `Whirlpool` `Recover` `Toxic` `Cosmic-Power`
+> EVs: `HP 252` `DEF 128` `SPD 128`
+- **Pidgeot #18**
+> Equip: `Luck_Incense`
+> Moves: NA
+
+**STRATEGY:**
+- [Whimsicott] Memento -2
+- [Arceus] Cosmic-Power +6
+- [Arceus] Toxic
+- [Arceus] Whirlpool
+- [Arceus] Recover on Low HP
+
+> <a:fidough_wow:1283739703140679703>  ***FidNotes:***
+-Against Gmax Snorlax/Gmax Corviknight lead, use Leech-Seed
+- Use Memento to debuff enemy"""
 
     pin = None
 
@@ -2038,7 +2088,26 @@ B. For Kangaskhan w/ Sash
 - [Arceus] Body-Press spam
 - [Arceus] Recover on Low HP"""
 
-    sab = None
+    sab = f"""**TEAM:**
+- **Mega-Banette #7124**
+> Equip: `Choice_Scarf`
+> Moves: `Trick` `Destiny-Bond`
+- **Sableye #302**
+> Ability: `Prankster`
+> Equip: `Luck_Incense`
+> Moves: `Destiny-Bond`
+- **Golden Zacian-Crowned #7893**
+> Equip: `Choice_Cloak`
+> Moves: `Behemoth-Blade` `Play-Rough` `Crunch` `Sacred-Sword | Close-Combat`
+> EVs: `ATK 252` `HP 252` or `ATK 252 DEF 128 SPD 128`
+
+**STRATEGY:**
+- [Mega-Banette] Destiny-Bond
+- [Sableye] Destiny-Bond
+- [Zacian-Crowned] Behemoth-Blade | Play-Rough
+
+> <a:fidough_wow:1283739703140679703>  ***FidNotes:***
+- Sableye must have Prankster ability"""
 
     sal = f"""**TEAM:**
 **__1st Position__**
@@ -2266,7 +2335,7 @@ class SD_MC_GOLD_THUMBNAIL:
 
     agg = GOLDEN_MEGA_POKEMON_URL.mega_aggron
 
-    ala = None
+    ala = GOLDEN_MEGA_POKEMON_URL.mega_alakazam
 
     alt = GOLDEN_MEGA_POKEMON_URL.mega_altaria
 
@@ -2274,7 +2343,7 @@ class SD_MC_GOLD_THUMBNAIL:
 
     aud = GOLDEN_MEGA_POKEMON_URL.mega_audino
 
-    ban = None
+    ban = GOLDEN_MEGA_POKEMON_URL.mega_banette
 
     bee = GOLDEN_MEGA_POKEMON_URL.mega_beedrill
 
@@ -2294,7 +2363,7 @@ class SD_MC_GOLD_THUMBNAIL:
     gav = GOLDEN_MEGA_POKEMON_URL.mega_gardevoir
 
     gen = GOLDEN_MEGA_POKEMON_URL.mega_gengar
-    gla = None
+    gla = GOLDEN_MEGA_POKEMON_URL.mega_glalie
 
     gya = GOLDEN_MEGA_POKEMON_URL.mega_gyarados
     her = GOLDEN_MEGA_POKEMON_URL.mega_heracross
@@ -2321,12 +2390,12 @@ class SD_MC_GOLD_THUMBNAIL:
 
     mmx = GOLDEN_MEGA_POKEMON_URL.mega_mewtwo_x
     mmy = GOLDEN_MEGA_POKEMON_URL.mega_mewtwo_y
-    pid = None
+    pid = GOLDEN_MEGA_POKEMON_URL.mega_pidgeot
 
     pin = None
 
     ray = GOLDEN_MEGA_POKEMON_URL.mega_rayquaza
-    sab = None
+    sab = GOLDEN_MEGA_POKEMON_URL.mega_sableye
 
     sal = GOLDEN_MEGA_POKEMON_URL.mega_salamence
     sce = GOLDEN_MEGA_POKEMON_URL.mega_sceptile
@@ -2468,7 +2537,7 @@ class MC_GOLD_BUTTON_EMOJI:
     abs = "<:7129:1478741677723226133>"
     aer = None
     agg = "<:7069:1478741542205395157>"
-    ala = None
+    ala = "<:7051:1573243364998905967>"
     alt = "<:7117:1494538453319160001>"
     amp = "<:7030:1478741557128462398>"
     aud = "<:7096:1478741534626156564>"
@@ -2484,7 +2553,7 @@ class MC_GOLD_BUTTON_EMOJI:
     gar = "<:7036:1478741555287167066>"
     gav = "<:7024:1478741558781284372>"
     gen = "<:7042:1478741553123037304>"
-    gla = None
+    gla = "<:7132:1573244716068118640>"
     gya = "<:7099:1478741532864544893>"
     her = "<:7066:1478741543916408853>"
     hou = "<:7078:1478741540569481359>"
@@ -2502,7 +2571,7 @@ class MC_GOLD_BUTTON_EMOJI:
     pid = "<:7039:1521716092438052914>"
     pin = None
     ray = "<:7120:1478741528267722813>"
-    sab = None
+    sab = "<:7033:1573238018008031262>"
     sal = "<:7135:1478741522584436938>"
     sce = "<:7015:1478741566108602379>"
     sci = "<:7054:1478741548186206319>"

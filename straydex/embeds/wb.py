@@ -69,19 +69,40 @@ def wb_mvp_strat(guild: discord.Guild, boss_name: str, user_display_name: str):
     if boss_name == "uss":
         thumbnail_icon_link = f"https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/shiny/urshifu-gmax.png"
         header_text = f"SHINY GIGANTAMAX-URSHIFU-SINGLESTRIKE #{dex_number}"
-        strat = WB_MVPStrat.uss
+        strat = WB_MVPStrat.new_uss
 
     # MMY METRONOME FOR URS
     elif boss_name == "urs":
         thumbnail_icon_link = f"https://raw.githubusercontent.com/msikma/pokesprite/master/pokemon-gen8/shiny/urshifu-rapid-strike-gmax.png"
         header_text = f"SHINY GIGANTAMAX-URSHIFU-RAPIDSTRIKE #{dex_number}"
-        strat = WB_MVPStrat.necorzma_ultra
+        strat = WB_MVPStrat.new_urs
 
     elif boss_name == "alc":
-        strat = WB_MVPStrat.alcremie
+        strat = WB_MVPStrat.new_alcremie
 
     elif boss_name == "gri":
-        strat = WB_MVPStrat.grimm
+        strat = WB_MVPStrat.new_grimm
+
+    elif boss_name == "mac":
+        strat = WB_MVPStrat.new_machamp
+
+    elif boss_name in ["ril", "cor"]:
+        strat = WB_MVPStrat.new_rilla_corvi
+
+    elif boss_name in ("cha", "but"):
+        strat = WB_MVPStrat.new_zard_butterfree
+
+    elif boss_name in ["meo", "eev", "int"]:
+        strat = WB_MVPStrat.new_meowth_eevee_inteleon
+
+    elif boss_name in ["san", "bla", "dre"]:
+        strat = WB_MVPStrat.new_sanda_blastoise_dreadnaw
+
+    elif boss_name in ["tox", "gen"]:
+        strat = WB_MVPStrat.new_tox_gengar
+
+    elif boss_name == "cop":
+        strat = WB_MVPStrat.new_copperajah
 
     elif boss_name == "coa":
         strat = WB_MVPStrat.coa
@@ -89,14 +110,10 @@ def wb_mvp_strat(guild: discord.Guild, boss_name: str, user_display_name: str):
     elif boss_name == "pik":
         strat = WB_MVPStrat.pika
 
-    elif boss_name == "gen":
-        strat = WB_MVPStrat.gengar
 
     elif boss_name == "sno":
         strat = WB_MVPStrat.snorlax
 
-    elif boss_name == "tox":
-        strat = WB_MVPStrat.toxic
 
     elif boss_name == "lap":
         strat = WB_MVPStrat.lapras
@@ -109,22 +126,20 @@ def wb_mvp_strat(guild: discord.Guild, boss_name: str, user_display_name: str):
     elif boss_name in ["dur"]:
         strat = WB_MVPStrat.braviary
 
-    elif boss_name in ["ril", "cor", "cop"]:
-        strat = WB_MVPStrat.zard
 
-    elif boss_name in ["dre", "fla", "app"]:
+    elif boss_name in ["fla", "app"]:
         strat = WB_MVPStrat.gard2
 
     elif boss_name == "mel":
-        strat = WB_MVPStrat.mel
-        
+        strat = WB_MVPStrat.new_mel
+
     elif boss_name in ["orb", "hat"]:
         strat = WB_MVPStrat.incineroar
 
-    elif boss_name in ("cen", "cha", "but"):
+    elif boss_name == "cen":
         strat = WB_MVPStrat.shuckle
 
-    elif boss_name in ("ven", "mac", "gab"):
+    elif boss_name in ("ven", "gab"):
         strat = WB_MVPStrat.necorzma_ultra
 
     else:

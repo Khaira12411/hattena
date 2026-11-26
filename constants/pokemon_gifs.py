@@ -37,6 +37,7 @@ class REGULAR_POKEMON_URL:
 
 
 class GOLDEN_MEGA_POKEMON_URL:
+    mega_pidgeot = "https://cdn.discordapp.com/attachments/1512165486987710537/1519802806737829977/7139.gif?ex=6b00aea9&is=6aff5d29&hm=6388b4ca0a53a5f77c5fff4f13183e8904bc18dc6d0971fc5e6709ce6ca2f372"
     mega_latios = "https://cdn.discordapp.com/attachments/1512165486987710537/1512175998609653760/7144.gif?ex=6a3ade24&is=6a398ca4&hm=8551f2df653891ef0e2efb205ccb7f31a27f1f47c434808fa2b0c62524bed819"
     mega_metagross = "https://cdn.discordapp.com/attachments/1488781422679556170/1496616712811053186/7138.gif?ex=69ffa06e&is=69fe4eee&hm=463428438ed13b90012befea6faca8bafea5cbe7fb1dc4e8096afd3b83f84882"
     mega_altaria = "https://cdn.discordapp.com/attachments/1488781422679556170/1489089152015400990/7117.gif?ex=69e2ec57&is=69e19ad7&hm=34cb015f9eb8ff8e409153c4f29db500597882fd77cee4f72f55520c836056a2"
@@ -52,9 +53,13 @@ class GOLDEN_MEGA_POKEMON_URL:
 
     mega_gengar = "https://cdn.discordapp.com/attachments/1260532287729045530/1263050619833421825/094-mega.gif?ex=67cd520e&is=67cc008e&hm=a8aebf42c5b8aa4b112c71c6308d0985bce19c1d1996df28edf05ea9178534b6&"
 
+    mega_glalie = "https://cdn.discordapp.com/attachments/1566913465249964094/1567235842643202299/7132.gif?ex=6b01325e&is=6affe0de&hm=a0891968f90c3f8c2aad6d24eb0f92990607c76d8361030cc45ab2d6e26c6aed"
+
     mega_scizor = "https://cdn.discordapp.com/attachments/1260532287729045530/1268640542263218238/212-mega.gif?ex=67cd38d3&is=67cbe753&hm=383251777078b43889fc908750cb539792ad60c7ff591f3e721d5421fd6e5c21&"
 
     mega_aggron = "https://cdn.discordapp.com/attachments/1308674732769673229/1309342319400714280/306-mega.gif?ex=67ccfa8f&is=67cba90f&hm=0294bc6e0fe24c6e77bbb382e3c34d0660ea21a752b82690e1080681ba0d1ca3&"
+
+    mega_alakazam = "https://cdn.discordapp.com/attachments/1512165486987710537/1527412321222135981/7051.gif?ex=6b00ae13&is=6aff5c93&hm=4acdd4b0cce6f91bbed570bba6f228b0c921d85c94efe2193e2c47d2b7e1275b"
 
     mega_abomasnow = "https://cdn.discordapp.com/attachments/1308674732769673229/1316840354217197608/460-mega.gif?ex=67cde3a6&is=67cc9226&hm=6de38bf7ebc2c3353454023b7bd6590123c1b903cd00594b494a9b76e0ac8125&"
 
@@ -80,6 +85,7 @@ class GOLDEN_MEGA_POKEMON_URL:
 
     mega_rayquaza = "https://media.discordapp.net/attachments/673287515117191171/1369991880091111486/7120.gif?ex=68b0df1d&is=68af8d9d&hm=093a7c4df0ea4c5484b38eab7ef4f4ffc2a027d8948d647a0f29eb37d7ba05ef&="
 
+    mega_sableye = "https://cdn.discordapp.com/attachments/1557119287129407591/1557487096095047761/7033.gif?ex=6b00aae4&is=6aff5964&hm=9d353b4a6a840a53633618e28f1141f900ad12640be40ed88fcb9f43ca463620"
     mega_absol = "https://media.discordapp.net/attachments/677411940989009923/1392959189508165663/7129.gif?ex=68b0b5d6&is=68af6456&hm=de2b612d02cacb43aed2ad31c08475f2122c271a64c02ca6a96a1a9398464189&="
 
     mega_audino = "https://media.discordapp.net/attachments/1323758555605631001/1415848151725641798/mega-audino.gif?ex=68c55b98&is=68c40a18&hm=f33c7321654d8fa88852b96aa486a2dddc025e5fe1bfc1ecf148a5a41c19126f&=&width=73&height=108"
