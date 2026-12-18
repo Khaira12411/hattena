@@ -14,6 +14,7 @@ Straymon's Treasure Trove of *PokéMeow* Knowledge! Use `!H` (help) to access th
 - **`!EV`**  Event Codex
 - **`!EX`**  Explore Codex
 - **`!FA`**  Faction Codex
+- **`!HIKER`**  Hiker Codex
 - **`!IC`**  Icon Codex
 - **`!IT`**  Item Codex
 - **`!MC`**  Mega Chamber Codex
@@ -607,7 +608,7 @@ Members can show off their collections in <#1298114332583788597>
 - **`!UBGTRA`**  Trading Guide"""
 
     hiker = """# STRAYDEX: HIKER
-Recommended Pokemon and moves for Hiker:
+Recommended Pokemon and moves for `;hiker`:
 - **Weak:** lvl 30 Tyrogue High-Jump-Kick
 - **Decent:** lvl 49 Klinklang Mirror-Shot
 - **Good:** lvl 45 Darmanitan Fire-Punch
