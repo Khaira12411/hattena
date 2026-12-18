@@ -84,6 +84,13 @@ straydex_ar = {
             "function": build_sd_main_embed,
         }
     },
+    "hiker": {
+        "": {
+            "text": SD_MAIN_DESC.hiker,
+            "image_url": SD_MAIN_IMAGES.hiker,
+            "function": build_sd_main_embed,
+        }
+    },
     "it": {
         "": {
             "text": SD_MAIN_DESC.it,

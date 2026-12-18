@@ -605,6 +605,16 @@ Members can show off their collections in <#1298114332583788597>
 - **`!UBGRES`**  Research Guide
 - **`!UBGSWA`**  Swap Guide
 - **`!UBGTRA`**  Trading Guide"""
+
+    hiker = """# STRAYDEX: HIKER
+Recommended Pokemon and moves for Hiker:
+- **Weak:** lvl 30 Tyrogue High-Jump-Kick
+- **Decent:** lvl 49 Klinklang Mirror-Shot
+- **Good:** lvl 45 Darmanitan Fire-Punch
+- **A lot:** lvl 80 Machoke Karate-Chop
+
+Credits to .arandomcat
+"""
     straymon = """# STRAYMON CLAN
 Server Owner: <@952071312124313611>
 
@@ -715,6 +725,7 @@ Server Owner: <@952071312124313611>
 
 
 class SD_MAIN_IMAGES:
+    hiker = "https://media.discordapp.net/attachments/1358029599463968798/1583358594752053329/UBG01.png?ex=6b26191a&is=6b24c79a&hm=e9e28fe16cff34bef763303e77a0d17a461b2d5b0bb56262c971814f292415ae&format=webp&quality=lossless&width=516&height=268"
     berries = "https://media.discordapp.net/attachments/1358029599463968798/1488084980604080280/UBG01_22.png?ex=69cb7ea2&is=69ca2d22&hm=f1bb90c83b2e7421aa812904f5fa4002d62f73e2df7343a329b323ecf7e206f8&=&format=webp&quality=lossless&width=389&height=163"
     bf = "https://media.discordapp.net/attachments/1358029599463968798/1484897501541826621/UBG01_16.png?ex=69bfe610&is=69be9490&hm=5df127e73813bd824dcaba1c9ab6f5e6830a307b468becee4c43e702657e3726&=&format=webp&quality=lossless"
     nature = "https://media.discordapp.net/attachments/1358029599463968798/1484423378155737168/UBG01_13.png?ex=69be2c80&is=69bcdb00&hm=ee47174841cea80d17efb9ac2fa5074c9a6d4618430fbac1cc5c204c62bbd5ca&=&format=webp&quality=lossless"
