@@ -613,6 +613,7 @@ Recommended Pokemon and moves for `;hiker`:
 - **Decent:** lvl 49 Klinklang Mirror-Shot
 - **Good:** lvl 45 Darmanitan Fire-Punch
 - **A lot:** lvl 80 Machoke Karate-Chop
+- **Insane:** lvl 65 Gigalith Rock-Slide (try Stone-Edge if too weak)
 
 Credits to .arandomcat
 """
